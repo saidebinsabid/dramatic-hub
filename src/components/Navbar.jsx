@@ -1,6 +1,6 @@
 import React from "react";
 
-const Navbar = () => {
+const Navbar = ({ searchText, setSearchText }) => {
   const link = (
     <>
       <li>HOME</li>
@@ -70,6 +70,8 @@ const Navbar = () => {
       </svg>
       <input
         type="search"
+        value={searchText} 
+        onChange={(e) => setSearchText(e.target.value)}
         placeholder="Search"
         className="bg-transparent outline-none text-sm text-white placeholder-white/60 w-24 md:w-40"
       />
